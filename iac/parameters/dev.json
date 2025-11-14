@@ -1,0 +1,18 @@
+{
+    "storageName": {
+        "value": "sadevopsdemork30"
+    },
+    "containers": {
+        "value": [
+            "images",
+            "logs",
+            "input"
+        ]
+    },
+    "queues": {
+        "value": [
+            "jobqueue",
+            "mailqueue"
+        ]
+    }
+}
